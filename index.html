@@ -379,6 +379,12 @@
   <!-- Sun -->
   <a-sphere position="28 26 -60" radius="3.2" material="color:#FFF5B0;emissive:#ffe06e;emissiveIntensity:0.7;shader:flat"></a-sphere>
 
+  <!-- VoyaVerse Sky Text -->
+  <a-text value="VOYAVERSE" position="0 35 -80" align="center" 
+          color="#ff6b6b" width="45" height="10" 
+          material="shader:flat;opacity:0.85"
+          animation="property:rotation; to:0 360 0; loop:true; dur:120000; easing:linear"></a-text>
+
   <!-- Clouds -->
   <a-entity position="-22 17 -55">
     <a-sphere radius="4.2" color="#fff" opacity="0.88"></a-sphere>
@@ -585,45 +591,6 @@
            material="opacity:0;transparent:true;depthWrite:false"></a-box>
   </a-entity>
 
-  <!-- ══ NPC 5 – Sensei Kato (SPEAK 1) ══ -->
-  <a-entity id="npc-5" position="19 0 -15" class="npc-entity" data-id="5" visible="false">
-    <a-box position="0 0.22 0" width="5.5" height="0.44" depth="5" color="#7B5E2A" roughness="0.82"></a-box>
-    <a-box position="0 2.2 -1.8" width="5" height="4" depth="0.12" color="#1a0a30"></a-box>
-    <a-box position="-1.8 2.2 -1.74" width="1.3" height="4" depth="0.08" color="#c0392b" opacity="0.7"></a-box>
-    <a-box position=" 1.8 2.2 -1.74" width="1.3" height="4" depth="0.08" color="#c0392b" opacity="0.7"></a-box>
-    <a-cylinder position="-0.2 0.9 0" height="1.4" radius="0.16" color="#1c4532"></a-cylinder>
-    <a-cylinder position=" 0.2 0.9 0" height="1.4" radius="0.16" color="#1c4532"></a-cylinder>
-    <a-box position="-0.2 0.25 0.08" width="0.28" height="0.12" depth="0.42" color="#1a1a1a"></a-box>
-    <a-box position=" 0.2 0.25 0.08" width="0.28" height="0.12" depth="0.42" color="#1a1a1a"></a-box>
-    <a-box position="0 1.95 0" width="0.72" height="1.1" depth="0.42" color="#1e8449"></a-box>
-    <a-box position="0 2.3 0.22" width="0.22" height="0.32" depth="0.04" color="#fff"></a-box>
-    <a-box position="-0.07 2.36 0.23" width="0.1" height="0.09" depth="0.03" color="#c0392b"></a-box>
-    <a-box position=" 0.07 2.36 0.23" width="0.1" height="0.09" depth="0.03" color="#c0392b"></a-box>
-    <a-sphere position="0 2.36 0.237" radius="0.04" color="#c0392b"></a-sphere>
-    <a-cylinder position="-0.52 1.95 0" height="0.9" radius="0.11" color="#1e8449" rotation="0 0 20"></a-cylinder>
-    <a-sphere position="-0.64 1.55 0" radius="0.12" color="#d4a76a"></a-sphere>
-    <a-cylinder position=" 0.52 1.95 0" height="0.9" radius="0.11" color="#1e8449" rotation="0 0 -58"></a-cylinder>
-    <a-sphere position=" 0.96 2.38 0" radius="0.12" color="#d4a76a"></a-sphere>
-    <a-cylinder position="-0.74 1.3 0" height="0.42" radius="0.04" color="#555"></a-cylinder>
-    <a-sphere position="-0.74 1.52 0" radius="0.1" color="#333"></a-sphere>
-    <a-cylinder position="0 2.6 0" height="0.22" radius="0.13" color="#d4a76a"></a-cylinder>
-    <a-sphere position="0 2.94 0" radius="0.30" color="#d4a76a"></a-sphere>
-    <a-sphere position="0 3.17 0" radius="0.27" color="#1a0a00" scale="1 0.52 1"></a-sphere>
-    <a-sphere position="-0.31 2.94 0" radius="0.08" color="#c49060"></a-sphere>
-    <a-sphere position=" 0.31 2.94 0" radius="0.08" color="#c49060"></a-sphere>
-    <a-sphere position="-0.11 2.98 0.265" radius="0.055" color="#fff" scale="1 0.9 0.5"></a-sphere>
-    <a-sphere position=" 0.11 2.98 0.265" radius="0.055" color="#fff" scale="1 0.9 0.5"></a-sphere>
-    <a-sphere position="-0.11 2.99 0.28" radius="0.04" color="#1a0000"></a-sphere>
-    <a-sphere position=" 0.11 2.99 0.28" radius="0.04" color="#1a0000"></a-sphere>
-    <a-box position="0 2.81 0.296" width="0.12" height="0.018" depth="0.01" color="#fff"></a-box>
-    <a-animation attribute="rotation" from="0 185 0" to="0 160 0" direction="alternate" dur="4200" repeat="indefinite" easing="easeInOutSine"></a-animation>
-    <a-text value="🎤  Sensei Kato" position="0 4.4 0" align="center" color="#ffd93d" width="3.2" side="double"></a-text>
-    <a-torus id="ring-5" position="0 0.3 0" radius="1.2" radius-tubular="0.05" color="#82e0aa" visible="false"
-             animation="property:rotation; to:0 360 0; loop:true; dur:2800; easing:linear"></a-torus>
-    <a-box class="npc-clickbox" data-npcid="5" position="0 1.7 0" width="1.4" height="3.2" depth="1.4"
-           material="opacity:0;transparent:true;depthWrite:false"></a-box>
-  </a-entity>
-
   <!-- ══ NPC 6 – Sensei Tanaka (LISTEN 2) ══ -->
   <a-entity id="npc-6" position="-20 0 -28" class="npc-entity" data-id="6" visible="false">
     <a-box position="0 0.22 0" width="4.5" height="0.44" depth="4.5" color="#7B5228" roughness="0.82"></a-box>
@@ -682,6 +649,45 @@
     <a-torus id="ring-7" position="0 0.18 0" radius="1.1" radius-tubular="0.05" color="#ffd700" visible="false"
              animation="property:rotation; to:0 360 0; loop:true; dur:2800; easing:linear"></a-torus>
     <a-box class="npc-clickbox" data-npcid="7" position="0 1.7 0" width="1.4" height="3.2" depth="1.4"
+           material="opacity:0;transparent:true;depthWrite:false"></a-box>
+  </a-entity>
+
+  <!-- ══ NPC 5 – Sensei Kato (SPEAK 1) ══ -->
+  <a-entity id="npc-5" position="19 0 -15" class="npc-entity" data-id="5" visible="false">
+    <a-box position="0 0.22 0" width="5.5" height="0.44" depth="5" color="#7B5E2A" roughness="0.82"></a-box>
+    <a-box position="0 2.2 -1.8" width="5" height="4" depth="0.12" color="#1a0a30"></a-box>
+    <a-box position="-1.8 2.2 -1.74" width="1.3" height="4" depth="0.08" color="#c0392b" opacity="0.7"></a-box>
+    <a-box position=" 1.8 2.2 -1.74" width="1.3" height="4" depth="0.08" color="#c0392b" opacity="0.7"></a-box>
+    <a-cylinder position="-0.2 0.9 0" height="1.4" radius="0.16" color="#1c4532"></a-cylinder>
+    <a-cylinder position=" 0.2 0.9 0" height="1.4" radius="0.16" color="#1c4532"></a-cylinder>
+    <a-box position="-0.2 0.25 0.08" width="0.28" height="0.12" depth="0.42" color="#1a1a1a"></a-box>
+    <a-box position=" 0.2 0.25 0.08" width="0.28" height="0.12" depth="0.42" color="#1a1a1a"></a-box>
+    <a-box position="0 1.95 0" width="0.72" height="1.1" depth="0.42" color="#1e8449"></a-box>
+    <a-box position="0 2.3 0.22" width="0.22" height="0.32" depth="0.04" color="#fff"></a-box>
+    <a-box position="-0.07 2.36 0.23" width="0.1" height="0.09" depth="0.03" color="#c0392b"></a-box>
+    <a-box position=" 0.07 2.36 0.23" width="0.1" height="0.09" depth="0.03" color="#c0392b"></a-box>
+    <a-sphere position="0 2.36 0.237" radius="0.04" color="#c0392b"></a-sphere>
+    <a-cylinder position="-0.52 1.95 0" height="0.9" radius="0.11" color="#1e8449" rotation="0 0 20"></a-cylinder>
+    <a-sphere position="-0.64 1.55 0" radius="0.12" color="#d4a76a"></a-sphere>
+    <a-cylinder position=" 0.52 1.95 0" height="0.9" radius="0.11" color="#1e8449" rotation="0 0 -58"></a-cylinder>
+    <a-sphere position=" 0.96 2.38 0" radius="0.12" color="#d4a76a"></a-sphere>
+    <a-cylinder position="-0.74 1.3 0" height="0.42" radius="0.04" color="#555"></a-cylinder>
+    <a-sphere position="-0.74 1.52 0" radius="0.1" color="#333"></a-sphere>
+    <a-cylinder position="0 2.6 0" height="0.22" radius="0.13" color="#d4a76a"></a-cylinder>
+    <a-sphere position="0 2.94 0" radius="0.30" color="#d4a76a"></a-sphere>
+    <a-sphere position="0 3.17 0" radius="0.27" color="#1a0a00" scale="1 0.52 1"></a-sphere>
+    <a-sphere position="-0.31 2.94 0" radius="0.08" color="#c49060"></a-sphere>
+    <a-sphere position=" 0.31 2.94 0" radius="0.08" color="#c49060"></a-sphere>
+    <a-sphere position="-0.11 2.98 0.265" radius="0.055" color="#fff" scale="1 0.9 0.5"></a-sphere>
+    <a-sphere position=" 0.11 2.98 0.265" radius="0.055" color="#fff" scale="1 0.9 0.5"></a-sphere>
+    <a-sphere position="-0.11 2.99 0.28" radius="0.04" color="#1a0000"></a-sphere>
+    <a-sphere position=" 0.11 2.99 0.28" radius="0.04" color="#1a0000"></a-sphere>
+    <a-box position="0 2.81 0.296" width="0.12" height="0.018" depth="0.01" color="#fff"></a-box>
+    <a-animation attribute="rotation" from="0 185 0" to="0 160 0" direction="alternate" dur="4200" repeat="indefinite" easing="easeInOutSine"></a-animation>
+    <a-text value="🎤  Sensei Kato" position="0 4.4 0" align="center" color="#ffd93d" width="3.2" side="double"></a-text>
+    <a-torus id="ring-5" position="0 0.3 0" radius="1.2" radius-tubular="0.05" color="#82e0aa" visible="false"
+             animation="property:rotation; to:0 360 0; loop:true; dur:2800; easing:linear"></a-torus>
+    <a-box class="npc-clickbox" data-npcid="5" position="0 1.7 0" width="1.4" height="3.2" depth="1.4"
            material="opacity:0;transparent:true;depthWrite:false"></a-box>
   </a-entity>
 
@@ -933,7 +939,7 @@
   <div id="waypointBanner"></div>
   <div id="petalHint">🌸 Click a cherry blossom tree to shake petals!</div>
 
-  <!-- Activity Panel (9 orbs) -->
+  <!-- Activity Panel (9 orbs in new order) -->
   <div id="activityPanel">
     <div class="ap-header">Activities</div>
     <div class="act-orb active-orb" id="act-orb-1" onclick="launchActivity(1)" title="Officer Tanaka">
@@ -952,16 +958,16 @@
       <div class="orb-emoji">🎧</div><div class="orb-label">Kimura</div><div class="orb-type">Listen 1</div><div class="orb-check">✓</div>
     </div>
     <div class="orb-connector"></div>
-    <div class="act-orb locked" id="act-orb-5" onclick="launchActivity(5)" title="Sensei Kato">
-      <div class="orb-emoji">🎤</div><div class="orb-label">Kato</div><div class="orb-type">Speak 1</div><div class="orb-check">✓</div>
-    </div>
-    <div class="orb-connector"></div>
     <div class="act-orb locked" id="act-orb-6" onclick="launchActivity(6)" title="Sensei Tanaka">
       <div class="orb-emoji">🎧</div><div class="orb-label">Tanaka</div><div class="orb-type">Listen 2</div><div class="orb-check">✓</div>
     </div>
     <div class="orb-connector"></div>
     <div class="act-orb locked" id="act-orb-7" onclick="launchActivity(7)" title="Sensei Nakamura">
       <div class="orb-emoji">🎧</div><div class="orb-label">Nakamura</div><div class="orb-type">Listen 3</div><div class="orb-check">✓</div>
+    </div>
+    <div class="orb-connector"></div>
+    <div class="act-orb locked" id="act-orb-5" onclick="launchActivity(5)" title="Sensei Kato">
+      <div class="orb-emoji">🎤</div><div class="orb-label">Kato</div><div class="orb-type">Speak 1</div><div class="orb-check">✓</div>
     </div>
     <div class="orb-connector"></div>
     <div class="act-orb locked" id="act-orb-8" onclick="launchActivity(8)" title="Sensei Suzuki">
@@ -1066,7 +1072,7 @@
         <div class="ob-icon">✅</div>
         <div class="ob-text">
           <h4>Complete & Progress</h4>
-          <p>Finish each activity to unlock the next — completed orbs turn green ✓</p>
+          <p>Finish each activity to unlock the next — completed NPCs disappear ✓</p>
         </div>
       </div>
       <div class="ob-step">
@@ -1084,6 +1090,9 @@
 <div id="toast"></div>
 
 <script>
+// Activity order mapping (visual orb order → actual activity ID)
+const ACTIVITY_ORDER = [1, 2, 3, 4, 6, 7, 5, 8, 9];
+
 // DATA
 const CONVERSATIONS = [
   {
@@ -1286,7 +1295,9 @@ function dismissOnboarding() {
 
 function highestUnlocked() {
   const done = getCompleted();
-  for(let i=1;i<=9;i++) if(!done.includes(i)) return i;
+  for(let i=0; i<ACTIVITY_ORDER.length; i++) {
+    if(!done.includes(ACTIVITY_ORDER[i])) return ACTIVITY_ORDER[i];
+  }
   return 10;
 }
 
@@ -1301,20 +1312,22 @@ function getCompleted() {
 function refreshOrbStates() {
   const done = getCompleted();
   const next = highestUnlocked();
-  for(let i=1;i<=9;i++){
-    const orb = document.getElementById('act-orb-'+i);
-    if(!orb) continue;
+  
+  ACTIVITY_ORDER.forEach((actId, idx) => {
+    const orb = document.getElementById('act-orb-'+actId);
+    if(!orb) return;
     orb.classList.remove('active-orb','done-orb','locked');
-    if(done.includes(i))       orb.classList.add('done-orb');
-    else if(i === next)        orb.classList.add('active-orb');
+    if(done.includes(actId))   orb.classList.add('done-orb');
+    else if(actId === next)    orb.classList.add('active-orb');
     else                       orb.classList.add('locked');
-  }
+  });
+
   const bar=document.getElementById('progressStrip'); bar.innerHTML='';
-  for(let i=1;i<=9;i++){
+  ACTIVITY_ORDER.forEach(actId => {
     const d=document.createElement('div');
-    d.className='pdot'+(done.includes(i)?' done':'');
+    d.className='pdot'+(done.includes(actId)?' done':'');
     bar.appendChild(d);
-  }
+  });
 }
 
 function launchActivity(nid) {
@@ -1338,18 +1351,20 @@ function syncNPCVisibility() {
   for(let i=1;i<=9;i++){
     const el=document.getElementById('npc-'+i);
     if(!el) continue;
-    el.setAttribute('visible', i === next);
+    el.setAttribute('visible', i === next && !done.includes(i));
   }
 }
 
 function advanceNPC() {
   const done = getCompleted();
-  const prev = done[done.length-1];
+  const prevId = done[done.length-1];
   const next = highestUnlocked();
 
-  const prevEl=document.getElementById('npc-'+prev);
+  // Hide completed NPC
+  const prevEl=document.getElementById('npc-'+prevId);
   if(prevEl) prevEl.setAttribute('visible',false);
 
+  // Show next NPC
   if(next<=9){
     const nextEl=document.getElementById('npc-'+next);
     if(nextEl) nextEl.setAttribute('visible',true);
